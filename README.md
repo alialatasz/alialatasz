@@ -141,7 +141,7 @@ I am **Ali Alatas**, a **Computer Engineering** undergraduate at **Universitas N
       </p>
       <p>
         <a href="https://github.com/alialatasz/Blueprint-Projek-Web-360"><strong>Repository</strong></a> &nbsp;·&nbsp;
-        <a href="https://blueprint-projek-web-360.vercel.app"><strong>Live Demo →</strong></a>
+        <a href="https://virtualtour-id.vercel.app/"><strong>Live Demo →</strong></a>
       </p>
     </td>
   </tr>
