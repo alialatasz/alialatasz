@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 120" width="100%" height="100%" fill="none" role="img" aria-label="Contribution Snake Placeholder (Dark)">
+  <rect x="1" y="1" width="878" height="118" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+  <text x="440" y="56" text-anchor="middle" fill="#38BDF8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="14" font-weight="600">Contribution Snake SVG Pending First GitHub Action Run</text>
+  <text x="440" y="80" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="12.5">Run Actions → "Update Profile Metrics &amp; Snake" to generate live contribution animation.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 210" width="100%" height="100%" fill="none" role="img" aria-label="GitHub Overview Stats">
+  <rect x="1" y="1" width="538" height="208" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="24" y="22" width="36" height="3" rx="1.5" fill="#38BDF8" />
+  <text x="24" y="46" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">GitHub Engineering Stats</text>
+  <text x="516" y="46" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11">@alialatasz</text>
+  <line x1="24" y1="58" x2="516" y2="58" stroke="#1E293B" stroke-width="1" />
+  <text x="28" y="78" fill="#38BDF8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12">◆</text>
+  <text x="50" y="78" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Total Contributions</text>
+  <text x="512" y="78" text-anchor="end" fill="#F8FAFC" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="14" font-weight="700">35 (30d public)</text>
+  <text x="28" y="110" fill="#818CF8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12">◈</text>
+  <text x="50" y="110" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Public Repositories</text>
+  <text x="512" y="110" text-anchor="end" fill="#F8FAFC" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="14" font-weight="700">10</text>
+  <text x="28" y="142" fill="#38BDF8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12">●</text>
+  <text x="50" y="142" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Total Commits (Year)</text>
+  <text x="512" y="142" text-anchor="end" fill="#F8FAFC" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="14" font-weight="700">Synced via Actions</text>
+  <text x="28" y="174" fill="#818CF8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12">▲</text>
+  <text x="50" y="174" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Pull Requests &amp; Issues</text>
+  <text x="512" y="174" text-anchor="end" fill="#F8FAFC" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="14" font-weight="700">1 Follower</text>
+</svg>

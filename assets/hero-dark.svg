@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%" fill="none" role="img" aria-label="Ali Alatas - Full-Stack &amp; Mobile Engineer">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111C33" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#162033" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0D1424" stop-opacity="0.96" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="gridDark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Base Frame -->
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#bgDark)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="2" y="2" width="1196" height="316" rx="17" fill="url(#gridDark)" />
+
+  <!-- Ambient Glows -->
+  <circle cx="980" cy="70" r="210" fill="url(#glowCyan)" />
+  <circle cx="210" cy="280" r="190" fill="url(#glowIndigo)" />
+
+  <!-- Top Accent Line -->
+  <rect x="48" y="34" width="64" height="4" rx="2" fill="url(#accentGrad)" />
+
+  <!-- Status Pill -->
+  <rect x="48" y="54" width="332" height="30" rx="15" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="68" cy="69" r="4.5" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+  <text x="84" y="73.5" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2">OPEN TO COLLABORATION &amp; ROLES</text>
+
+  <!-- Hero Title & Role -->
+  <text x="48" y="142" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8">Ali Alatas</text>
+  <text x="48" y="180" fill="url(#accentGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.2">Full-Stack &amp; Mobile Engineer</text>
+
+  <!-- Subtitle -->
+  <text x="48" y="216" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Computer Engineering @ UNNES · Crafting scalable web apps, cross-platform mobile,</text>
+  <text x="48" y="238" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">real-time P2P systems, and interactive 360° / AR digital experiences.</text>
+
+  <!-- Bottom Meta Chips -->
+  <rect x="48" y="262" width="128" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#334155" stroke-width="1" />
+  <text x="112" y="280" text-anchor="middle" fill="#E2E8F0" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="600">Web · Next.js</text>
+
+  <rect x="186" y="262" width="146" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#334155" stroke-width="1" />
+  <text x="259" y="280" text-anchor="middle" fill="#E2E8F0" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="600">Mobile · Flutter</text>
+
+  <rect x="342" y="262" width="142" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#334155" stroke-width="1" />
+  <text x="413" y="280" text-anchor="middle" fill="#E2E8F0" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="600">3D · WebGL / AR</text>
+
+  <!-- Right Side Code Card -->
+  <rect x="740" y="42" width="412" height="236" rx="14" fill="url(#cardGrad)" stroke="#2A3A55" stroke-width="1.2" />
+  <rect x="740" y="42" width="412" height="36" rx="14" fill="#1E293B" fill-opacity="0.55" />
+  <rect x="740" y="64" width="412" height="14" fill="#1E293B" fill-opacity="0.55" />
+  <line x1="740" y1="78" x2="1152" y2="78" stroke="#2A3A55" stroke-width="1" />
+
+  <!-- Window Controls -->
+  <circle cx="764" cy="60" r="5" fill="#F87171" />
+  <circle cx="782" cy="60" r="5" fill="#FBBF24" />
+  <circle cx="800" cy="60" r="5" fill="#34D399" />
+  <text x="946" y="64" text-anchor="middle" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">ali@github: ~/profile</text>
+
+  <!-- Code Lines -->
+  <text x="764" y="108" fill="#818CF8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="13">const <tspan fill="#38BDF8">engineer</tspan> <tspan fill="#CBD5E1">=</tspan> <tspan fill="#94A3B8">{</tspan></text>
+  <text x="782" y="134" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="13">handle: <tspan fill="#34D399">"@alialatasz"</tspan>,</text>
+  <text x="782" y="160" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="13">focus:  <tspan fill="#FDE68A">["Full-Stack", "Mobile", "360°"]</tspan>,</text>
+  <text x="782" y="186" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="13">stack:  <tspan fill="#FDE68A">["TS", "Next.js", "Dart", "Java"]</tspan>,</text>
+  <text x="782" y="212" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="13">base:   <tspan fill="#34D399">"Semarang, Indonesia"</tspan>,</text>
+  <text x="782" y="238" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="13">status: <tspan fill="#38BDF8">"Shipping in public"</tspan></text>
+  <text x="764" y="262" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="13">};</text>
+</svg>
