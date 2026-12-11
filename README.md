@@ -57,7 +57,7 @@ I am **Ali Alatas**, a **Computer Engineering** undergraduate at **Universitas N
 <table width="100%">
   <tr>
     <td width="25%" align="center">
-      <strong>10</strong><br />
+      <strong>11</strong><br />
       <sub>Public Repositories</sub>
     </td>
     <td width="25%" align="center">
@@ -65,7 +65,7 @@ I am **Ali Alatas**, a **Computer Engineering** undergraduate at **Universitas N
       <sub>Core Languages</sub>
     </td>
     <td width="25%" align="center">
-      <strong><a href="https://github.com/alialatasz/Newest-Theme-Portofolio"><code>Newest-Theme-Portofolio</code></a></strong><br />
+      <strong><a href="https://github.com/alialatasz/alialatasz"><code>alialatasz</code></a></strong><br />
       <sub>Latest Active Repo</sub>
     </td>
     <td width="25%" align="center">
