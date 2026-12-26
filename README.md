@@ -57,7 +57,7 @@ I am **Ali Alatas**, a **Computer Engineering** undergraduate at **Universitas N
 <table width="100%">
   <tr>
     <td width="25%" align="center">
-      <strong>11</strong><br />
+      <strong>12</strong><br />
       <sub>Public Repositories</sub>
     </td>
     <td width="25%" align="center">
@@ -65,11 +65,11 @@ I am **Ali Alatas**, a **Computer Engineering** undergraduate at **Universitas N
       <sub>Core Languages</sub>
     </td>
     <td width="25%" align="center">
-      <strong><a href="https://github.com/alialatasz/alialatasz"><code>alialatasz</code></a></strong><br />
+      <strong><a href="https://github.com/alialatasz/Cryptography-Streamlit"><code>Cryptography-Streamlit</code></a></strong><br />
       <sub>Latest Active Repo</sub>
     </td>
     <td width="25%" align="center">
-      <strong>25 Dec 2026 (WIB)</strong><br />
+      <strong>26 Dec 2026 (WIB)</strong><br />
       <sub>Auto-Synced</sub>
     </td>
   </tr>
