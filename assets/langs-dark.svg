@@ -9,23 +9,23 @@
   <text x="24" y="46" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Most Used Languages</text>
   <text x="436" y="46" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11">By Code Volume</text>
   <rect x="24" y="72" width="412" height="10" rx="5" fill="#1E293B" />
-  <g clip-path="url(#barClip_dark)"><rect x="24" y="72" width="111.4" height="10" fill="#3178C6" /><rect x="135.37738818467835" y="72" width="98.5" height="10" fill="#E34F26" /><rect x="233.8401715330769" y="72" width="52.7" height="10" fill="#00B4AB" /><rect x="286.5725224751775" y="72" width="51.5" height="10" fill="#ED8B00" /><rect x="338.07562590653976" y="72" width="41.7" height="10" fill="#3572A5" /><rect x="379.7724636157884" y="72" width="22.2" height="10" fill="#F7DF1E" /></g>
+  <g clip-path="url(#barClip_dark)"><rect x="24" y="72" width="136.1" height="10" fill="#3178C6" /><rect x="160.0992708773818" y="72" width="90.0" height="10" fill="#E34F26" /><rect x="250.13066031087018" y="72" width="48.2" height="10" fill="#00B4AB" /><rect x="298.34752623688155" y="72" width="47.1" height="10" fill="#ED8B00" /><rect x="345.44040543830647" y="72" width="38.1" height="10" fill="#3572A5" /><rect x="383.56673201860605" y="72" width="20.5" height="10" fill="#F7DF1E" /></g>
   <circle cx="30" cy="108" r="4.5" fill="#3178C6" />
   <text x="42" y="112" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
-  <text x="214" y="112" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">27.0%</text>
+  <text x="214" y="112" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">33.0%</text>
   <circle cx="246" cy="108" r="4.5" fill="#E34F26" />
   <text x="258" y="112" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">HTML</text>
-  <text x="430" y="112" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">23.9%</text>
+  <text x="430" y="112" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">21.9%</text>
   <circle cx="30" cy="138" r="4.5" fill="#00B4AB" />
   <text x="42" y="142" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Dart</text>
-  <text x="214" y="142" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">12.8%</text>
+  <text x="214" y="142" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">11.7%</text>
   <circle cx="246" cy="138" r="4.5" fill="#ED8B00" />
   <text x="258" y="142" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Java</text>
-  <text x="430" y="142" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">12.5%</text>
+  <text x="430" y="142" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">11.4%</text>
   <circle cx="30" cy="168" r="4.5" fill="#3572A5" />
   <text x="42" y="172" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Python</text>
-  <text x="214" y="172" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">10.1%</text>
+  <text x="214" y="172" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">9.3%</text>
   <circle cx="246" cy="168" r="4.5" fill="#F7DF1E" />
   <text x="258" y="172" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
-  <text x="430" y="172" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">5.4%</text>
+  <text x="430" y="172" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5">5.0%</text>
 </svg>
