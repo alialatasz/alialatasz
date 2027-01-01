@@ -65,11 +65,11 @@ I am **Ali Alatas**, a **Computer Engineering** undergraduate at **Universitas N
       <sub>Core Languages</sub>
     </td>
     <td width="25%" align="center">
-      <strong><a href="https://github.com/alialatasz/portofolio-zahruny"><code>portofolio-zahruny</code></a></strong><br />
+      <strong><a href="https://github.com/alialatasz/alialatasz"><code>alialatasz</code></a></strong><br />
       <sub>Latest Active Repo</sub>
     </td>
     <td width="25%" align="center">
-      <strong>31 Dec 2026 (WIB)</strong><br />
+      <strong>01 Jan 2027 (WIB)</strong><br />
       <sub>Auto-Synced</sub>
     </td>
   </tr>
